@@ -75,6 +75,7 @@ Models and model platforms used within the Google AI ecosystem.
 Developer tools and integrations supporting agentic workflows.
 
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — Open protocol for connecting AI systems to tools and data.
+- [Kling AI Partner Plugin & MCP](https://github.com/klingai-tech/skills) — Official Google Antigravity Partner Marketplace plugin, Agent Skills, and OAuth 2.1 Streamable HTTP MCP server (`https://kling.ai/mcp/plugin`) for multimodal video, image, and motion-control generation.
 - [Google Workspace APIs](https://developers.google.com/workspace) — APIs for Google productivity tools.
 - [Google Maps Platform](https://developers.google.com/maps) — Mapping and geospatial APIs.
 - [Google Search APIs](https://developers.google.com/custom-search) — Search integration capabilities.
