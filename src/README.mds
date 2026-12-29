@@ -2,8 +2,6 @@ doc "Awesome Google Antigravity" {
   badges []
   | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-  toc = auto
-
   | > A curated list of resources, tools, frameworks, documentation, tutorials, and ecosystem projects related to Google Antigravity and agentic software development.
   |
   | Google Antigravity is Google's platform for building software in the agent-first era. It provides tools, frameworks, and infrastructure that help developers build, deploy, orchestrate, and manage AI-powered agents and agentic applications.
@@ -12,6 +10,7 @@ doc "Awesome Google Antigravity" {
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
+toc = auto
   section "Official Resources" {
     | Official Google Antigravity resources and documentation.
     |
