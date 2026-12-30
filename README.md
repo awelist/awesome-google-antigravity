@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of resources, tools, frameworks, documentation, tutorials, and ecosystem projects related to Google Antigravity and agentic software development.
 
@@ -10,7 +10,7 @@ Google Antigravity is Google's platform for building software in the agent-first
 
 This list is intended for software developers, AI engineers, platform engineers, researchers, founders, and organizations interested in agentic systems, AI-assisted development, and next-generation software architectures.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -129,14 +129,14 @@ Communities and forums related to Google AI and agentic development.
 
 ## Related Awesome Lists
 
-- [Awesome AI](https://github.com/brandonhimpfen/awesome-ai) — Artificial intelligence tools, frameworks, models, and resources.
-- [Awesome AI Agents](https://github.com/brandonhimpfen/awesome-ai-agents) — Frameworks, tools, and resources for building AI agents.
-- [Awesome Prompt Engineering](https://github.com/brandonhimpfen/awesome-prompt-engineering) — Prompt design, optimization, and evaluation resources.
-- [Awesome Generative AI](https://github.com/brandonhimpfen/awesome-generative-ai) — Models, tools, frameworks, and platforms for generative AI.
-- [Awesome LLMOps](https://github.com/brandonhimpfen/awesome-llmops) — Resources for operating and managing LLM systems.
-- [Awesome MLOps](https://github.com/brandonhimpfen/awesome-mlops) — Machine learning operations tools and practices.
-- [Awesome AI Infrastructure](https://github.com/brandonhimpfen/awesome-ai-infrastructure) — Infrastructure and deployment resources for AI systems.
-- [Awesome Machine Learning](https://github.com/brandonhimpfen/awesome-machine-learning) — Machine learning libraries, frameworks, and resources.
+- [Awesome AI](https://github.com/awelist/awesome-ai) — Artificial intelligence tools, frameworks, models, and resources.
+- [Awesome AI Agents](https://github.com/awelist/awesome-ai-agents) — Frameworks, tools, and resources for building AI agents.
+- [Awesome Prompt Engineering](https://github.com/awelist/awesome-prompt-engineering) — Prompt design, optimization, and evaluation resources.
+- [Awesome Generative AI](https://github.com/awelist/awesome-generative-ai) — Models, tools, frameworks, and platforms for generative AI.
+- [Awesome LLMOps](https://github.com/awelist/awesome-llmops) — Resources for operating and managing LLM systems.
+- [Awesome MLOps](https://github.com/awelist/awesome-mlops) — Machine learning operations tools and practices.
+- [Awesome AI Infrastructure](https://github.com/awelist/awesome-ai-infrastructure) — Infrastructure and deployment resources for AI systems.
+- [Awesome Machine Learning](https://github.com/awelist/awesome-machine-learning) — Machine learning libraries, frameworks, and resources.
 
 ## Contribute
 
